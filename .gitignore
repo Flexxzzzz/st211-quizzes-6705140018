@@ -1,0 +1,34 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest cache
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+envronment/
+
+# Coverage reports
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build and distribution files
+build/
+dist/
+*.egg-info/
+
+# OS generated files
+.DS_Store
+Thumbs.db
